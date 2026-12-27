@@ -1,0 +1,19 @@
+name: ExplodingCow
+version: '${version}'
+main: org.example.explodingcow.ExplodingCows
+api-version: '1.21'
+load: POSTWORLD
+commands:
+  vaca:
+    description: Aparece una vaca frente a ti
+    usage: /vaca [cantidad]
+    permission: explodingcows.vaca
+    permission-message: No tienes permiso para usar /vaca
+  vacareload:
+    description: Recarga el config de ExplodingCows
+    usage: /vacareload
+    permission: explodingcows.vaca
+permissions:
+  explodingcows.vaca:
+    description: Permite usar el comando /vaca
+    default: op

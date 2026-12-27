@@ -1,0 +1,6 @@
+#Potencia de la explosión al dar clic derecho a vaca o cerdo.
+#Un TNT normal es 4. Cambiar este número no requiere recompilar.
+potencia-explosion: 20
+#Mensaje que recibe el jugador al usar /vaca.
+#%cantidad% se reemplaza por el número de vacas.
+mensaje-vaca: "¡%cantidad% vaca(s) para ti!"
